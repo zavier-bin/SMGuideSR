@@ -1,0 +1,2 @@
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-42/stage2_post_cross_confidence_fragmented_stable_gain_um_teacher_guide_reward.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented_stable_gain_um_teacher_guide_reward.yaml

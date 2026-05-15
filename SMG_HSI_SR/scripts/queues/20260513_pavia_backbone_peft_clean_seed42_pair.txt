@@ -1,0 +1,2 @@
+config/Pavia/scale_x4/20260513-Pavia-backbone-peft-clean/seed-42/on-post_guide_cross_head-only_bridge_lora_full_legacy_v1.yaml
+config/Pavia/scale_x4/20260513-Pavia-backbone-peft-clean/seed-42/on-post_guide_cross_head-only_lora_full_nobridge_v1.yaml

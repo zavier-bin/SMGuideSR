@@ -1,0 +1,33 @@
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Local agent / tool state
+.codex/
+.agents/
+SMG_HSI_SR/.codex/
+SMG_HSI_SR/.agents/
+SMG_HSI_SR/.git/
+
+# Logs / runtime
+nohup.out
+screenlog.*
+*.log
+SMG_HSI_SR/screen_logs/
+
+# Training outputs
+SMG_HSI_SR/checkpoints/
+output-1/
+
+# Large datasets and weights
+datasets/**/*.mat
+HyperSIGMA_pth/*.pth
+
+# Optional caches
+.cache/

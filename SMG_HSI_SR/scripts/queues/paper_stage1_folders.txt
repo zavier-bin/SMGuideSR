@@ -1,0 +1,4 @@
+config/Pavia/scale_x4/20260418-Pavia-paper-stage1-sr
+config/Pavia/scale_x4/20260418-Pavia-paper-stage1-um
+config/Houston/scale_x4/20260418-Houston-paper-stage1-sr
+config/Houston/scale_x4/20260418-Houston-paper-stage1-um

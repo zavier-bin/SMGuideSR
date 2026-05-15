@@ -1,0 +1,4 @@
+config/Pavia/scale_x4/20260511-Pavia-backbone-neck-priority/seed-2026/on-post_guide_cross_head-only_neckadapterlast2_last2residual_v1.yaml
+config/Pavia/scale_x4/20260511-Pavia-backbone-neck-priority/seed-2026/on-post_guide_cross_head-only_neckadapterlast2_weightedlast2_densebackbone_v1.yaml
+config/Pavia/scale_x4/20260511-Pavia-backbone-neck-priority/seed-2026/on-post_guide_cross_head-only_neckadapterlast2_weightedlast2_densebackbone_trainmode_v1.yaml
+config/Pavia/scale_x4/20260511-Pavia-backbone-neck-priority/seed-2026/on-post_guide_cross_head-only_neckadapterlast2_weightedlast2_tailpreguide_v1.yaml

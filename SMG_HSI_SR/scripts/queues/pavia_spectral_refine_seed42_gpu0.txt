@@ -1,0 +1,2 @@
+config/Pavia/scale_x4/20260427-Pavia-spectral-refine/seed-42/on-post_guide_cross_head-only_samrefine_w001_keepguide.yaml
+config/Pavia/scale_x4/20260427-Pavia-spectral-refine/seed-42/on-post_guide_cross_head-only_samrefine_w001_guidefade.yaml

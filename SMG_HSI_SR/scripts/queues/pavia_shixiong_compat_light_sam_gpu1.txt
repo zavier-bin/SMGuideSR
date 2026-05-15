@@ -1,0 +1,1 @@
+config/Pavia/shixiong_compatible/seed-42/pavia_simple_cross_compat_light_sam.yaml

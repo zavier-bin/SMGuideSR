@@ -1,0 +1,3 @@
+config/Pavia/scale_x4/20260507-Pavia-dynamicfusion-best/seed-42/on-post_guide_cross_head-only_dynamicfusion_v1.yaml
+config/Pavia/scale_x4/20260507-Pavia-dynamicfusion-best/seed-2026/on-post_guide_cross_head-only_dynamicfusion_v1.yaml
+config/Pavia/scale_x4/20260507-Pavia-dynamicfusion-best/seed-3407/on-post_guide_cross_head-only_dynamicfusion_v1.yaml

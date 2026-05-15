@@ -1,0 +1,6 @@
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-42/stage2_post_cross_confidence_fragmented.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-3407/stage2_post_cross_confidence_fragmented.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-42/stage2_post_cross_confidence_fragmented.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-3407/stage2_post_cross_confidence_fragmented.yaml

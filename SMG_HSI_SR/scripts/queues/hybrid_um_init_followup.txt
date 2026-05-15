@@ -1,0 +1,2 @@
+config/Houston/scale_x4/20260422-Houston-stage2-fusion-best20/seed-42/stage2_post_cross_confidence_best20_stablelite_selective_gate_hybrid_um_init.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-42/stage2_post_cross_confidence_fragmented_stable_gain_selective_gate_hybrid_um_init.yaml

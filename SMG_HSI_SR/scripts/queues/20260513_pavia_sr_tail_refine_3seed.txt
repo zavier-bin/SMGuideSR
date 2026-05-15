@@ -1,0 +1,3 @@
+config/Pavia/scale_x4/20260513-Pavia-sr-tail-refine/seed-42/on-post_guide_cross_head-only_sr_tail_refine_v1.yaml
+config/Pavia/scale_x4/20260513-Pavia-sr-tail-refine/seed-2026/on-post_guide_cross_head-only_sr_tail_refine_v1.yaml
+config/Pavia/scale_x4/20260513-Pavia-sr-tail-refine/seed-3407/on-post_guide_cross_head-only_sr_tail_refine_v1.yaml

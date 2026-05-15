@@ -1,0 +1,2 @@
+config/Pavia/scale_x4/20260508-Pavia-neckonly-sr/seed-42/on-post_guide_cross_head-only_auxreshead_v3_alpha005.yaml
+config/Pavia/scale_x4/20260508-Pavia-neckonly-sr/seed-3407/on-post_guide_cross_head-only_auxreshead_v3_alpha005.yaml

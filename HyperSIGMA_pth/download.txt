@@ -1,0 +1,17 @@
+https://hf-mirror.com/WHU-Sigma/HyperSIGMA/resolve/main/spat-vit-base-ultra-checkpoint-1599.pth?download=true
+  out=spat-vit-base-ultra-checkpoint-1599.pth
+
+https://hf-mirror.com/WHU-Sigma/HyperSIGMA/resolve/main/spat-vit-huge-ultra-checkpoint-1599.pth?download=true
+  out=spat-vit-huge-ultra-checkpoint-1599.pth
+
+https://hf-mirror.com/WHU-Sigma/HyperSIGMA/resolve/main/spat-vit-large-ultra-checkpoint-1599.pth?download=true
+  out=spat-vit-large-ultra-checkpoint-1599.pth
+
+https://hf-mirror.com/WHU-Sigma/HyperSIGMA/resolve/main/spec-vit-base-ultra-checkpoint-1599.pth?download=true
+  out=spec-vit-base-ultra-checkpoint-1599.pth
+
+https://hf-mirror.com/WHU-Sigma/HyperSIGMA/resolve/main/spec-vit-huge-ultra-checkpoint-1599.pth?download=true
+  out=spec-vit-huge-ultra-checkpoint-1599.pth
+
+https://hf-mirror.com/WHU-Sigma/HyperSIGMA/resolve/main/spec-vit-large-ultra-checkpoint-1599.pth?download=true
+  out=spec-vit-large-ultra-checkpoint-1599.pth

@@ -1,0 +1,121 @@
+Dataset:
+  data_set_root_path: /new_home/zhaobinhan/SMGuideSR/datasets
+  dataset_name: Houston
+Network:
+  backbone_size: base
+  backbone_title: HyperSIGMA
+  backbone_weight_path: /new_home/zhaobinhan/SMGuideSR/HyperSIGMA_pth
+  num_tokens: 100
+  f_dim: 128
+  freeze_backbone: true
+  backbone_eval: true
+  load_backbone: true
+  use_sspm: false
+  fusion: true
+  patch_size: 1
+  tune_layer:
+  - 2
+  - 5
+  - 8
+  - 11
+  use_bridge_adapter: true
+  bridge_alpha_spat: 1.0
+  bridge_alpha_spec: 0.15
+  bridge_init_scale_spat: 0.1
+  bridge_init_scale_spec: 0.1
+  use_lora: true
+  lora_alpha: 8.0
+  lora_rank: 4
+  enable_sr: true
+  enable_um: true
+  use_um_guide: true
+  use_post_um_guide: true
+  post_guide_use_film: false
+  post_guide_use_spade: false
+  post_guide_use_cross_attn: true
+  post_guide_use_endmember_attn: false
+  post_guide_use_spatial_gate: false
+  post_guide_use_gate: false
+  post_guide_gate_init: 1.0
+  post_endmember_warmup_epochs: 0
+  post_endmember_warmup_type: linear
+  post_endmember_res_scale_init: 1.0
+  use_pre_um_guide: false
+  pre_guide_use_spat_film: false
+  pre_guide_use_spat_spade: false
+  pre_guide_use_endmember_attn: false
+  pre_guide_use_gate: false
+  pre_guide_gate_init: 1.0
+  pre_endmember_warmup_epochs: 0
+  pre_endmember_warmup_type: linear
+  pre_endmember_res_scale_init: 1.0
+  guide_detach_um: false
+  detach_um_backbone: true
+  um_input: lr
+  n_end: 20
+  use_guide_confidence: false
+  guide_confidence_detach: true
+  guide_confidence_floor: 0.05
+Testing:
+  gpu_memory_test: false
+  set_visdom: false
+  set_scalar: true
+  set_guide: true
+  use_cpu_test: false
+Training:
+  batchsize: 8
+  device: cuda:1
+  if_save_epoch: false
+  lr: 0.0001
+  weight_decay: 0.0001
+  lr_ratio_stage2: 0.05
+  adapter_lr: 1e-05
+  adapter_weight_decay: 1e-08
+  lora_lr: 1e-05
+  lora_weight_decay: 1e-08
+  neck_lr: 0.00015
+  neck_weight_decay: 0.0001
+  um_lr: 0.0001
+  um_weight_decay: 0.0001
+  um_lr_ratio_stage2: 0.5
+  tune_um_in_stage2: true
+  um_loss_weight: 1.0
+  sr_loss_weight: 2.0
+  um_recon_w: 1.0
+  um_sparse_w: 0.001
+  um_endmember_tv_w: 0.0001
+  um_aux_hr_w: 0.0
+  um_abundance_consistency_w: 0.0
+  um_hr_branch: false
+  um_hr_loss_w: 1.0
+  use_quarter_hr_consistency: false
+  quarter_hr_patch_size: 16
+  use_uncertainty_weighting: false
+  lr_decay_gamma: 0.5
+  lr_decay_patience: 10
+  lr_policy: plateau
+  maxEpochs: 60
+  n_scale: 4
+  pre_epoch: 0
+  save_epoch_freq: 5
+  seed: 2026
+  test_freq: 1
+  use_multi_gpu: false
+  load_pre: true
+  load_pre_path:
+  load_sr_head_path: 
+    checkpoints/Houston/scale_x4/20260418-Houston-paper-stage1-sr/seed-2026/best/_sr_stream_best.pth
+  load_um_head_path: 
+    checkpoints/Houston/scale_x4/20260418-Houston-paper-stage1-um/seed-2026/best/_um_stream_best.pth
+  load_sr_neck_path:
+  load_um_neck_path:
+  load_backbone_path:
+  train_num_workers: 2
+  val_num_workers: 1
+  optimizer_layout: compact
+  backbone_lr: 5e-06
+  backbone_weight_decay: 1e-08
+  stage2_detach_guide_epochs: 5
+  stage2_unfreeze_um_epoch: 10
+  guide_lowconf_w: 0.1
+  guide_residual_w: 0.01

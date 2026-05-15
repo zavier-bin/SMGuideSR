@@ -1,0 +1,14 @@
+config/Pavia/Pavia-stage-1-sr/seed-2026/n_scale-4.yaml
+config/Pavia/pavia-stage-1-um/seed-2026/n_end-10.yaml
+config/Pavia/scale_x4/20260417-Pavia-stage-2-head-only/seed-2026/off-post_guide_head-only.yaml
+config/Pavia/scale_x4/20260417-Pavia-stage-2-head-only/seed-2026/on-post_guide_cross_head-only.yaml
+
+config/Houston/Houston-stage-1-sr/seed-2026/n_scale-4.yaml
+config/Houston/Houston-stage-1-um/seed-2026/n_end-20.yaml
+config/Houston/scale_x4/20260417-Houston-stage-2-head-only/seed-2026/off-post_guide_head-only.yaml
+config/Houston/scale_x4/20260417-Houston-stage-2-head-only/seed-2026/on-post_guide_cross_head-only.yaml
+
+config/Houston/Houston-stage-1-sr/seed-3407/n_scale-4.yaml
+config/Houston/Houston-stage-1-um/seed-3407/n_end-20.yaml
+config/Houston/scale_x4/20260417-Houston-stage-2-head-only/seed-3407/off-post_guide_head-only.yaml
+config/Houston/scale_x4/20260417-Houston-stage-2-head-only/seed-3407/on-post_guide_cross_head-only.yaml

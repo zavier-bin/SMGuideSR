@@ -1,0 +1,9 @@
+# 2026-04-28 clean residual-confidence consistency follow-up
+# Pavia: main on-post guide + residual confidence package
+# Houston: main best20 stage2fix samprio - residual confidence package
+config/Pavia/scale_x4/20260428-Pavia-residual-confidence-clean/seed-42/on-post_guide_cross_head-only_resconf_on_clean.yaml
+config/Pavia/scale_x4/20260428-Pavia-residual-confidence-clean/seed-2026/on-post_guide_cross_head-only_resconf_on_clean.yaml
+config/Pavia/scale_x4/20260428-Pavia-residual-confidence-clean/seed-3407/on-post_guide_cross_head-only_resconf_on_clean.yaml
+config/Houston/scale_x4/20260428-Houston-residual-confidence-clean/seed-42/stage2_post_cross_confidence_best20_stablelite_um_teacher_guide_reward_stage2fix_samprio_resconf_off_clean.yaml
+config/Houston/scale_x4/20260428-Houston-residual-confidence-clean/seed-2026/stage2_post_cross_confidence_best20_stablelite_um_teacher_guide_reward_stage2fix_samprio_resconf_off_clean.yaml
+config/Houston/scale_x4/20260428-Houston-residual-confidence-clean/seed-3407/stage2_post_cross_confidence_best20_stablelite_um_teacher_guide_reward_stage2fix_samprio_resconf_off_clean.yaml

@@ -1,0 +1,18 @@
+# Pavia: higher ceiling search on the stronger seeds
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented_stable_gain.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-3407/stage2_post_cross_confidence_fragmented_stable_gain.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented_stable_gain_plus.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-3407/stage2_post_cross_confidence_fragmented_stable_gain_plus.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented_stable_sam.yaml
+config/Pavia/scale_x4/20260419-Pavia-paper-stage2-ablations/seed-3407/stage2_post_cross_confidence_fragmented_stable_sam.yaml
+
+# Houston: close the remaining PSNR gap and test SAM-first tradeoffs
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-42/stage2_post_cross_confidence_fragmented_stable_gain.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented_stable_gain.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-3407/stage2_post_cross_confidence_fragmented_stable_gain.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-42/stage2_post_cross_confidence_fragmented_stable_gain_plus.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented_stable_gain_plus.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-3407/stage2_post_cross_confidence_fragmented_stable_gain_plus.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-42/stage2_post_cross_confidence_fragmented_stable_sam.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-2026/stage2_post_cross_confidence_fragmented_stable_sam.yaml
+config/Houston/scale_x4/20260419-Houston-paper-stage2-ablations/seed-3407/stage2_post_cross_confidence_fragmented_stable_sam.yaml

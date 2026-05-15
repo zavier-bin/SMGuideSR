@@ -1,0 +1,3 @@
+config/Houston/scale_x4/20260422-Houston-stage2-fusion-best20/seed-42/stage2_post_cross_confidence_best20_stablelite_teacher_guide_reward_lite.yaml
+config/Houston/scale_x4/20260422-Houston-stage2-fusion-best20/seed-2026/stage2_post_cross_confidence_best20_stablelite_teacher_guide_reward_lite.yaml
+config/Houston/scale_x4/20260422-Houston-stage2-fusion-best20/seed-3407/stage2_post_cross_confidence_best20_stablelite_teacher_guide_reward_lite.yaml

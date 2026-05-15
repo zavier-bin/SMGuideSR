@@ -1,0 +1,1 @@
+config/Pavia/shixiong_compatible/seed-2026/pavia_simple_cross_compat.yaml
